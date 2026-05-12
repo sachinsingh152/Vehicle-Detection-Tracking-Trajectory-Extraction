@@ -1,14 +1,3 @@
-# main.py
-# ══════════════════════════════════════════════════════════════
-#  Entry point — reads config.py, runs tracker, saves plots.
-#
-#  Run:
-#      python main.py
-#
-#  Or override any config value from the command line:
-#      python main.py --video archive/Vodra/North.mp4 \
-#                     --start 0 --end 300 --model yolov8s.pt
-# ══════════════════════════════════════════════════════════════
 
 import argparse
 from pathlib import Path

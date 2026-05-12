@@ -32,7 +32,8 @@ Unlike trackers that only match high-confidence detections, ByteTrack uses **eve
 vehicle_tracking_project/
 │
 ├── config.py          ← ALL user settings (video path, frame range, model, thresholds)
-├── main.py            ← Entry point — run this
+├── main.py            ← Command-line entry point
+├── app.py             ← Streamlit web interface entry point
 ├── tracker.py         ← Detection + tracking loop, writes video + CSV
 ├── visualizer.py      ← Analysis plots and summary statistics
 ├── utils.py           ← Shared helpers (colors, drawing, video metadata)
@@ -123,6 +124,12 @@ python main.py --start 100 --end 400 --model yolov8s.pt
 
 # Run without opening a plot window (saves PNG only)
 python main.py --no-plot-window
+```
+
+### Step 5 (alternative) — Streamlit Web Interface
+Run the interactive web interface allowing you to upload videos and tweak parameters from the browser:
+```bash
+streamlit run app.py
 ```
 
 ### Step 5 (alternative) — Jupyter Notebook

@@ -33,7 +33,7 @@ def print_summary(df: pd.DataFrame) -> None:
 
 
 def save_plots(df: pd.DataFrame, output_dir: str, W: int, H: int,
-               show: bool = True) -> str:
+               show: bool = False) -> str:
     """
     Generate and save a 4-panel analysis figure.
 

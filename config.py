@@ -1,23 +1,9 @@
-# config.py
-# ══════════════════════════════════════════════════════════════
-#  All user-facing settings live here.
-#  Edit this file before running main.py or the notebook.
-# ══════════════════════════════════════════════════════════════
 
-# ── Input video ──────────────────────────────────────────────
-VIDEO_PATH = "archive/Vodra/North.mp4"
+VIDEO_PATH = "120678-721759752.mp4"
 
-# ── Frame range (0-indexed, inclusive) ───────────────────────
-#    Set END_FRAME = -1 to process until the end of the video
 START_FRAME = 0
-END_FRAME   = 500
+END_FRAME   = 100
 
-# ── Model ────────────────────────────────────────────────────
-#    Options (trade speed for accuracy):
-#      "yolov8n.pt"  — nano,   fastest,  ~52 mAP
-#      "yolov8s.pt"  — small,  balanced, ~57 mAP
-#      "yolov8m.pt"  — medium, accurate, ~63 mAP
-#      "yolov8l.pt"  — large,  best,     ~67 mAP
 YOLO_MODEL = "yolov8n.pt"
 
 # ── Detection thresholds ─────────────────────────────────────
